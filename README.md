@@ -1,9 +1,9 @@
-# React Portfolio
+# Anshu Kumar - React Portfolio
 
 Sections: About Me, Projects, Skills, Resume and Contact.
 
-**Live site:** add your deployed URL here
-**Repository:** add your GitHub URL here
+**Live site (after deployment):** https://andy899898.github.io/portfolio_assignment/
+**Repository:** https://github.com/andy899898/portfolio_assignment
 
 ## Development
     npm install

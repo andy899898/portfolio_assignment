@@ -1,6 +1,6 @@
 // Edit this file with your own details
 export const profile = {
-  name: "Your Name",
+  name: "Anshu Kumar",
   role: "Frontend Developer",
   email: "you@example.com",
   about: "I build responsive web applications with React. Replace this with a short introduction about yourself.",
